@@ -23,6 +23,12 @@ Dependencies
 * Install LibBladeRF - http://www.github.com/nuand/bladeRF
 * Install SoapySDR: https://github.com/pothosware/SoapySDR/wiki
 
+Or install Blade RF packages on Ubuntu:
+::
+
+    sudo add-apt-repository -y ppa:bladerf/bladerf
+    sudo apt-get install bladerf libbladerf-dev
+
 ^^^^^^^^^^^^^^^^^^^^^^^
 Building Soapy Blade RF
 ^^^^^^^^^^^^^^^^^^^^^^^
