@@ -1,5 +1,5 @@
 ==========================================
-Soapy SDR plugin for Blade RF
+Soapy SDR plugin for bladeRF
 ==========================================
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapyBladeRF/images/soapy_sdr_bladerf_logo.png
